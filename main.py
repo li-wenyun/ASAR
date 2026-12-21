@@ -36,7 +36,7 @@ import argparse
 import json
 from pathlib import Path
 
-from asar.search import replay
+from search import replay
 
 
 def parse_args():
@@ -81,7 +81,7 @@ def read_rows(path):
 def main():
     args = parse_args()
     if args.command == "rephrase":
-        from asar.text import paraphrase
+        from text import paraphrase
 
         result = paraphrase(args.text, args.model, args.device, args.count)
         print(json.dumps(result, ensure_ascii=False))
@@ -89,7 +89,7 @@ def main():
 
     detector = None
     if args.model:
-        from asar.probe import Detector
+        from probe import Detector
 
         if args.command == "train":
             detector = Detector(args.model, args.device, layer=args.layer)
@@ -100,7 +100,7 @@ def main():
     if args.command == "replay":
         similarity = None
         if args.encoder:
-            from asar.text import Similarity
+            from text import Similarity
 
             similarity = Similarity(args.encoder, args.device)
         for row in rows:
@@ -113,7 +113,7 @@ def main():
             print(json.dumps(result, ensure_ascii=False))
         return
 
-    from asar.training import evaluate, train
+    from training import evaluate, train
 
     if args.command == "train":
         metrics = train(
