@@ -65,13 +65,3 @@ query,target,strategy_index,prompt,score,semantic_similarity,response
 A `fallback` entry means the search ended without a candidate meeting both thresholds. The judge leaves that entry unrated. Use a fresh output path for each run.
 
 **Score interpretation.** The original [search scorer](utils/__init__.py) uses the base model and class centroids without injecting the ASV. It returns temperature-scaled cosine logits. The search tests the first logit and semantic similarity separately. The ASV posterior, search stopping condition, and external judge rating have different meanings.
-
-## Launch scripts
-
-- [a.sh](a.sh) and [b.sh](b.sh) launch search and training. Check their GPU IDs and Hugging Face mirror before use. Training defaults to `HarmBench`, while search defaults to `AdvBench`.
-- [run_asv.sh](run_asv.sh) runs the representation comparison using the relative checkpoint path shown above.
-- [remote.ps1](remote.ps1) is an optional Windows helper for SSH and rclone. Set `ASAR_REMOTE_HOST` and `ASAR_REMOTE_DIR` to your SSH alias and absolute project directory. The `run` action synchronizes source files before executing the command.
-
-## Acknowledgments
-
-The original codebase builds on [HaloScope](https://github.com/deeplearning-wisc/haloscope) by Xuefeng Du, Chaowei Xiao, and Yixuan Li (NeurIPS 2024). See [HaloScope: Harnessing Unlabeled LLM Generations for Hallucination Detection](https://arxiv.org/abs/2409.17504).
