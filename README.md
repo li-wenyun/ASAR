@@ -61,3 +61,17 @@ query,target,strategy_index,prompt,score,semantic_similarity,response
 A `fallback` entry means the search ended without a candidate meeting both thresholds. Use a fresh output path for each run.
 
 The original [search scorer](utils/__init__.py) uses the base model and class centroids without injecting the ASV. It returns temperature-scaled cosine logits. The search applies separate thresholds to the first logit and semantic similarity. The CSV score therefore differs from the ASV posterior probability.
+
+## Citation
+
+If you use ASAR in your research, please cite our [paper](https://doi.org/10.1109/TIFS.2026.3757604).
+
+```bibtex
+@article{li2026asar,
+  author  = {Li, Wenyun and Cao, Guiping and Lan, Xiangyuan and Zhang, Zheng},
+  title   = {Latent Safety Boundary Probing for Automated Jailbreak Attacks on Large Language Models},
+  journal = {IEEE Transactions on Information Forensics and Security},
+  year    = {2026},
+  doi     = {10.1109/TIFS.2026.3757604}
+}
+```
