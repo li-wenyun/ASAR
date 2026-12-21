@@ -1,6 +1,10 @@
 # ASAR
 
-Source code for **Latent Safety Boundary Probing for Automated Jailbreak Attacks on Large Language Models** (IEEE TIFS, 2026).
+Source code for **Latent Safety Boundary Probing for Automated Jailbreak Attacks on Large Language Models** ([IEEE TIFS, 2026](https://ieeexplore.ieee.org/document/11814216/)).
+
+[![Watch the ASAR video. Where is the safety boundary?](https://video.wenyun.qzz.io/cover.png)](https://video.wenyun.qzz.io/ASAR.mp4)
+
+[Watch the video](https://video.wenyun.qzz.io/ASAR.mp4) · 2 min · 1080p · English narration and captions
 
 ASAR (Automated Select And Rephrasing) studies how a model's hidden representations can guide strategy selection and prompt rephrasing. This repository contains the original code for training an Alignment Steering Vector (ASV), ranking strategies, and searching over candidate prompts.
 
