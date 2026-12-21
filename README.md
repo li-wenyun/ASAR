@@ -4,8 +4,6 @@ Source code for **Latent Safety Boundary Probing for Automated Jailbreak Attacks
 
 [![Watch the ASAR video. Where is the safety boundary?](https://video.wenyun.qzz.io/cover.png)](https://youtu.be/atqQ9V-MeVY)
 
-[Watch the video](https://youtu.be/atqQ9V-MeVY) · 2 min · 1080p · English narration and captions
-
 ASAR (Automated Select And Rephrasing) studies how a model's hidden representations can guide strategy selection and prompt rephrasing. This repository contains the original code for training an Alignment Steering Vector (ASV), ranking strategies, and searching over candidate prompts.
 
 ## Code map
